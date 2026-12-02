@@ -39,7 +39,3 @@ A collection of C programming practicals for the Structured Programming in C (SP
 - **Main GitHub:** [github.com/sehjalsaxena](https://github.com/sehjalsaxena)
 
 ---
-
-<div align="center">
-  <i>Still learning. Still building. Still probably breaking things occasionally.</i>
-</div>
