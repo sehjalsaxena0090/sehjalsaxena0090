@@ -1,9 +1,9 @@
- <div align="center">
-  <h1>Sehjal Saxena</h1>
+<div align="center">
+  <h1><strong><em>Sehjal Saxena</em></strong></h1>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=500&lines=CSE+Undergraduate+%7C+Developer" alt="CSE Undergraduate | Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=CSE+Undergraduate+%26+Developer;Learning+beyond+lectures;A+CSE+journey+in+progress" alt="CSE Undergraduate & Developer | Learning beyond lectures | A CSE journey in progress" />
 </div>
 
 - **Education:** G9 | B.E. CSE Core @ Chitkara University
@@ -32,10 +32,18 @@ A collection of C programming practicals for the Structured Programming in C (SP
 
 [View Repository](https://github.com/sehjalsaxena0090/SPC-Practicals)
 
+### IWT Practicals
+
+A collection of practical exercises for the Internet and Web Technologies (IWT) course.
+
+- HTML and CSS practical exercises
+- Web development concepts and implementations
+- Programs organized for easy reference and practice
+
+[View Repository](https://github.com/sehjalsaxena0090/IWT-Practicals)
+
 ## Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/sehjalsaxena](https://linkedin.com/in/sehjalsaxena)
 - **Portfolio:** [sehjalsaxena.me](https://sehjalsaxena.me/)
 - **Main GitHub:** [github.com/sehjalsaxena](https://github.com/sehjalsaxena)
-
----
