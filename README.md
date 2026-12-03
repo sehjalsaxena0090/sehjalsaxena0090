@@ -1,3 +1,4 @@
+
 <div align="center">
   <h1><strong><em>Sehjal Saxena</em></strong></h1>
 </div>
@@ -22,25 +23,30 @@ I'm still discovering different areas of Computer Science, learning new things, 
 
 A collection of programming practicals, laboratory exercises, and academic code repositories maintained as part of my coursework.
 
-### SPC Practicals
-
-A collection of C programming practicals for the Structured Programming in C (SPC) course.
-
-- C programming exercises and laboratory practicals
-- Structured and beginner-friendly code
-- Programs organized for easy reference and practice
-
-[View Repository](https://github.com/sehjalsaxena0090/SPC-Practicals)
-
-### IWT Practicals
-
-A collection of practical exercises for the Internet and Web Technologies (IWT) course.
-
-- HTML and CSS practical exercises
-- Web development concepts and implementations
-- Programs organized for easy reference and practice
-
-[View Repository](https://github.com/sehjalsaxena0090/IWT-Practicals)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>SPC Practicals</h3>
+      <p>A collection of C programming practicals for the Structured Programming in C (SPC) course.</p>
+      <ul>
+        <li>C programming exercises</li>
+        <li>Laboratory practicals</li>
+        <li>Structured and beginner-friendly code</li>
+      </ul>
+      <a href="https://github.com/sehjalsaxena0090/SPC-Practicals">View Repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>IWT Practicals</h3>
+      <p>A collection of practical exercises for the Internet and Web Technologies (IWT) course.</p>
+      <ul>
+        <li>HTML and CSS exercises</li>
+        <li>Web development concepts</li>
+        <li>Practical implementations</li>
+      </ul>
+      <a href="https://github.com/sehjalsaxena0090/IWT-Practicals">View Repository ↗</a>
+    </td>
+  </tr>
+</table>
 
 ## Connect With Me
 
