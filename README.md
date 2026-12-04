@@ -33,7 +33,7 @@ A collection of programming practicals, laboratory exercises, and academic code 
         <li>Laboratory practicals</li>
         <li>Structured and beginner-friendly code</li>
       </ul>
-      <a href="https://github.com/sehjalsaxena0090/SPC-Practicals">View Repository ↗</a>
+      <a href="https://github.com/sehjalsaxena0090/SPC">View Repository ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>IWT Practicals</h3>
