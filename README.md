@@ -25,7 +25,7 @@ A collection of programming practicals, laboratory exercises, and academic code 
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>SPC Practicals</h3>
       <p>A collection of C programming practicals for the Structured Programming in C (SPC) course.</p>
       <ul>
@@ -35,7 +35,7 @@ A collection of programming practicals, laboratory exercises, and academic code 
       </ul>
       <a href="https://github.com/sehjalsaxena0090/SPC">View Repository ↗</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>IWT Practicals</h3>
       <p>A collection of practical exercises for the Internet and Web Technologies (IWT) course.</p>
       <ul>
@@ -44,6 +44,16 @@ A collection of programming practicals, laboratory exercises, and academic code 
         <li>Practical implementations</li>
       </ul>
       <a href="https://github.com/sehjalsaxena0090/IWT-Practicals">View Repository ↗</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>FCS Practicals</h3>
+      <p>A collection of practical exercises for the Fundamentals of Computer Science (FCS) course.</p>
+      <ul>
+        <li>Computer science lab exercises</li>
+        <li>Linux and command-line practice</li>
+        <li>Practical implementations</li>
+      </ul>
+      <a href="https://github.com/sehjalsaxena0090/FCS">View Repository ↗</a>
     </td>
   </tr>
 </table>
